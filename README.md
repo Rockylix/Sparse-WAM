@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://rockylix.github.io/Sparse-WAM.github.io/"><img alt="Project page" src="examples/image/badges/project.svg"></a>
   <a href="https://arxiv.org/abs/2609.38984"><img alt="arXiv: 2609.38984" src="examples/image/badges/arxiv.svg"></a>
-  <a href="https://huggingface.co/nvidia/Cosmos3-Edge-Policy-DROID"><img alt="NVIDIA Edge checkpoint on Hugging Face" src="examples/image/badges/checkpoint.svg"></a>
+  <a href="#checkpoints"><img alt="Checkpoints" src="examples/image/badges/checkpoint.svg"></a>
   <a href="docs/rtx4090.md"><img alt="Documentation" src="examples/image/badges/docs.svg"></a>
 </p>
 
@@ -28,6 +28,11 @@
 <p align="center">
   <a href="#overview">Overview</a> · <a href="#method">Method</a> · <a href="#main-results">Results</a> · <a href="#installation">Installation</a> · <a href="#example">Example</a> · <a href="#citation">Citation</a>
 </p>
+
+## Checkpoints
+
+- [NVIDIA Cosmos3 Edge (DROID) on Hugging Face](https://huggingface.co/nvidia/Cosmos3-Edge-Policy-DROID)
+- [FastWAM-Joint (LIBERO) on ModelScope](https://www.modelscope.cn/models/Mikuz12/Spec-Wam-libero)
 
 ## Overview
 
