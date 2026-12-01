@@ -29,11 +29,6 @@
   <a href="#overview">Overview</a> · <a href="#method">Method</a> · <a href="#main-results">Results</a> · <a href="#installation">Installation</a> · <a href="#example">Example</a> · <a href="#citation">Citation</a>
 </p>
 
-## Checkpoints
-
-- [NVIDIA Cosmos3 Edge (DROID) on Hugging Face](https://huggingface.co/nvidia/Cosmos3-Edge-Policy-DROID)
-- [FastWAM-Joint (LIBERO) on ModelScope](https://www.modelscope.cn/models/Mikuz12/Spec-Wam-libero)
-
 ## Overview
 
 Sparse-WAM speeds up world action models without retraining. The demo pairs the robot’s observations (left) with the future frames it imagines (right) as it puts the lizards in the bin.
@@ -84,6 +79,11 @@ Robust experiments on LIBERO-Plus with Fastwam-Joint.
 - [x] [Cosmos3 Edge on RTX 4090](docs/rtx4090.md)
 - [x] [FastWAM-Joint on LIBERO (offline, RTX 4090)](docs/fastwam_joint.md)
 - [ ] Cosmos3 Nano Policy
+
+## Checkpoints
+
+- [NVIDIA Cosmos3 Edge (DROID) on Hugging Face](https://huggingface.co/nvidia/Cosmos3-Edge-Policy-DROID)
+- [FastWAM-Joint (LIBERO) on ModelScope](https://www.modelscope.cn/models/Mikuz12/Spec-Wam-libero)
 
 ## News
 
