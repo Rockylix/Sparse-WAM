@@ -116,9 +116,6 @@ On an AgileX Cobot Magic, Sparse-WAM reaches 75.00% average success at 242 ms pe
 (2.08× over the 501 ms dense baseline). Per-task success rates and latency are in Table 4 of the paper,
 and the comparison videos are on the [project page](https://rockylix.github.io/Sparse-WAM.github.io/#real-world).
 
-> The reported 2.08× is retained as printed in the paper; the rounded latencies 501 ms and 242 ms do
-> not divide to exactly 2.08.
-
 ## Model support
 
 | Backbone | Status | Guide |
@@ -136,6 +133,8 @@ Model weights are not bundled with this repository.
 
 ## News
 
+- **[2026.12.04]** Documentation restructured with a table of contents, repository layout and development guide; [project page](https://rockylix.github.io/Sparse-WAM.github.io/) refreshed with interactive demos.
+- **[2026.11.27]** **FastWAM-Joint** support on LIBERO added to the inference interface.
 - **[2026.11.25]** Initial release with **Cosmos3 Edge** support.
 
 ## Installation
