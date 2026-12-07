@@ -228,9 +228,9 @@ ruff check src tests tools examples
 python tools/check_sources.py               # verify pinned vendor hashes
 ```
 
-CI runs the same checks on CPU together with `uv lock --check`, CLI/example help output and
-source/wheel build verification. The CPU suite does not load production checkpoints or prove GPU
-performance. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/validation.md](docs/validation.md).
+These checks run on CPU and do not load production checkpoints or prove GPU performance. See
+[CONTRIBUTING.md](CONTRIBUTING.md) and [docs/validation.md](docs/validation.md) for the full release
+checklist, including `uv lock --check`, CLI/example help output and source/wheel build verification.
 
 ## License
 
